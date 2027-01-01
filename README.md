@@ -3,11 +3,11 @@
 - **YouTube:** https://www.youtube.com/@SriNrusimhaPriya
 - **Archive.org audio:** https://archive.org/details/nRsiMha-priya
 - **Podcast RSS:** https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/auto-built-feeds/ta/nRsiMha-priya.rss
-- **Reliable transcripts archived:** **160** / **195** (see [MISSING.md](MISSING.md) for **35** pending ASR)
+- **Reliable transcripts archived:** **167** / **195** (see [MISSING.md](MISSING.md) for **28** pending ASR)
 
 ## Folders
 
 | Folder | Transcripts |
 |---|---:|
-| `.` | 160 |
+| `.` | 167 |
 

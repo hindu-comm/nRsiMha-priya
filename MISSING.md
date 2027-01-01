@@ -1,6 +1,6 @@
 # Missing Transcripts — nRsiMha-priya talks नृसिंह-प्रिय-धारा
 
-Videos/episodes lacking reliable YouTube transcripts (**35** missing out of **195** total; **160** archived).
+Videos/episodes lacking reliable YouTube transcripts (**28** missing out of **195** total; **167** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/@SriNrusimhaPriya
@@ -12,7 +12,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 |---|---:|
 | Garbled / hallucinated ASR | 1 |
 | Misdetected caption language | 25 |
-| Not fetched | 7 |
 | Transcripts disabled on YouTube | 2 |
 
 ## Garbled / hallucinated ASR (1)
@@ -46,16 +45,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `lZa6Iajm-so` | - | 31:36 | [006 | Nirvikalpaka - Savikalpaka Vicāram | SRIBHASHYAM | Kaniyambakkam Sri Venkatanathan Swami | MM](https://www.youtube.com/watch?v=lZa6Iajm-so) — available=[en]
 - [ ] `iErKfvfJYKU` | - | 25:21 | [004 | Sukamahamasvāpsam Vicāram | SRIBHASHYAM | Sri Gopalakrishnan Swami | Mathanthorum Makam](https://www.youtube.com/watch?v=iErKfvfJYKU) — available=[en]
 - [ ] `iY4RUURgNbQ` | - | 28:31 | [003 | Aśrayāṉupapatti | SRIBHASHYAM | Azhisoor  Sri Srinivasacharya Swami | Mathanthorum Makam](https://www.youtube.com/watch?v=iY4RUURgNbQ) — available=[en]
-
-## Not fetched (7)
-
-- [ ] `Z-NgrZSViyU` | - | - | [6-श्री पाञ्जरात्र आगम वित्वत् सबा- SESSION 2-कावेरिप्पाक्कम् श्री उ वे जगऩ्ऩाद पट्टर्](https://www.youtube.com/watch?v=Z-NgrZSViyU) — Raw caption JSON not fetched
-- [ ] `ylIs3LGt9ZI` | - | - | [5-श्री पाञ्जरात्र आगम वित्वत् सबा- SESSION 2-तिरुवहीन्द्रबुरम् श्री उ वे पार्गव पट्टर्, तिरुवुळ्ळूर्](https://www.youtube.com/watch?v=ylIs3LGt9ZI) — Raw caption JSON not fetched
-- [ ] `eVTLNlgOi54` | - | - | [4-श्री पाञ्जरात्र आगम वित्वत् सबा- SESSION 1 - तिरुवुळ्ळूर् श्री उ वे कोबालकृष्ण पट्टर्](https://www.youtube.com/watch?v=eVTLNlgOi54) — Raw caption JSON not fetched
-- [ ] `m-0J7M4GNuM` | - | - | [विल्लिवलम् श्रीमदऴगियसिङ्गर् शदमाऩ संवत्सरम् - तेवनार्विळागम् श्रीउवे सारनादाचार्य स्वामि-160526](https://www.youtube.com/watch?v=m-0J7M4GNuM) — Raw caption JSON not fetched
-- [ ] `69X8PrcIPuE` | - | - | [3-श्री पाञ्जरात्र आगम वित्वत् सबा- SESSION 1 - नॆल्लूर् श्री उ वे सम्बत्नारायण पट्टर्](https://www.youtube.com/watch?v=69X8PrcIPuE) — Raw caption JSON not fetched
-- [ ] `psxKPaXkc40` | - | - | [2-श्री पाञ्जरात्र आगम वित्वत् सबा- SESSION 1 - पॆरुमाळ् कोविल् श्री उ वे रामप्रियऩ् पट्टर्](https://www.youtube.com/watch?v=psxKPaXkc40) — Raw caption JSON not fetched
-- [ ] `uhV_bcnSqcA` | - | - | [1-श्री पाञ्जरात्र आगम वित्वत् सबा-श्रीमदऴगियसिङ्गर् अऩुक्रह पाषणम्, श्रीगार्यम् स्वामि उपक्रम पाषणम्](https://www.youtube.com/watch?v=uhV_bcnSqcA) — Raw caption JSON not fetched
 
 ## Transcripts disabled on YouTube (2)
 
