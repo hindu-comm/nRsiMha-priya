@@ -1,5 +1,5 @@
 +++
-title = "04 | Udgeeta Upaasanam | VEDA BHASHYAM| KeezhnathamSri UVe. Venugopalacharya Swami |மாதந்தோறும் மகம்"
+title = "04 | Udgeeta Upaasanam | VEDA BHASHYAM| KeezhnathamSri UVe. Venugopalacharya Swami |मादन्दोऱुम् मगम्"
 unicode_script = "devanagari"
 +++
 

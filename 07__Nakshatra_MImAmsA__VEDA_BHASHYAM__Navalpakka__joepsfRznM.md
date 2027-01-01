@@ -1,5 +1,5 @@
 +++
-title = "07 | Nakshatra MImAmsA | VEDA BHASHYAM | Navalpakkam Sri UVe Vasudevacharyar Swami |மாதந்தோறும் மகம்"
+title = "07 | Nakshatra MImAmsA | VEDA BHASHYAM | Navalpakkam Sri UVe Vasudevacharyar Swami |मादन्दोऱुम् मगम्"
 unicode_script = "devanagari"
 +++
 

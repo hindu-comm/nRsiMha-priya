@@ -1,5 +1,5 @@
 +++
-title = "03 | DhAna Stuti: in Rg VedA | VEDA BHASHYAM| BrhmaSri Harihara Raghavendran Swami |மாதந்தோறும் மகம்"
+title = "03 | DhAna Stuti: in Rg VedA | VEDA BHASHYAM| BrhmaSri Harihara Raghavendran Swami |मादन्दोऱुम् मगम्"
 unicode_script = "devanagari"
 +++
 

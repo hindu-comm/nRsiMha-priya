@@ -1,5 +1,5 @@
 +++
-title = "11-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம், ஸ்ரீமத்ஸார வித்வத் ஸபா - Valedictory Session"
+title = "11-श्रीमदऴगियसिङ्गर् सप्तदि महोत्सवम्, श्रीमत्सार वित्वत् सबा - Valedictory Session"
 unicode_script = "devanagari"
 +++
 

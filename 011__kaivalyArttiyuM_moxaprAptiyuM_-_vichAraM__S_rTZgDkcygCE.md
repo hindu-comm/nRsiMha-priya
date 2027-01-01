@@ -1,5 +1,5 @@
 +++
-title = "011 | கைவல்யார்த்தியும் மோக்ஷப்ராப்தியும் - விசாரம் | SRI GITA BHASHYAM |"
+title = "011 | कैवल्यार्त्तियुम् मोक्षप्राप्तियुम् - विसारम् | SRI GITA BHASHYAM |"
 unicode_script = "devanagari"
 +++
 

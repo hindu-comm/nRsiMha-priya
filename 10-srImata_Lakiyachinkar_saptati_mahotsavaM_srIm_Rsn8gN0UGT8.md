@@ -1,5 +1,5 @@
 +++
-title = "10-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம், ஸ்ரீமத்ஸார வித்வத் ஸபா - Kootthappakkam Sri Ranganathan Swami"
+title = "10-श्रीमदऴगियसिङ्गर् सप्तदि महोत्सवम्, श्रीमत्सार वित्वत् सबा - Kootthappakkam Sri Ranganathan Swami"
 unicode_script = "devanagari"
 +++
 

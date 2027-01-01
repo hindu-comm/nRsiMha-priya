@@ -1,5 +1,5 @@
 +++
-title = "3-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம், ஸ்ரீமத்ஸார வித்வத் ஸதஸ்- Kaniyambakkam Sri Varadadesikan Swami"
+title = "3-श्रीमदऴगियसिङ्गर् सप्तदि महोत्सवम्, श्रीमत्सार वित्वत् सदस्- Kaniyambakkam Sri Varadadesikan Swami"
 unicode_script = "devanagari"
 +++
 

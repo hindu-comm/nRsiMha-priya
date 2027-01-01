@@ -1,5 +1,5 @@
 +++
-title = "2-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம்-ஸ்ரீமத்ரஹஸ்யத்ரயஸாரம்-Alatturai Sri Badrinarayanacharya Swami"
+title = "2-श्रीमदऴगियसिङ्गर् सप्तदि महोत्सवम्-श्रीमत्रहस्यत्रयसारम्-Alatturai Sri Badrinarayanacharya Swami"
 unicode_script = "devanagari"
 +++
 

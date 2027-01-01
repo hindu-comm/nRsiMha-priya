@@ -1,5 +1,5 @@
 +++
-title = "06 | VEDA BHASHYAM | BrhmaSri Krishnamurthi Sastrigal | மாதந்தோறும் மகம்"
+title = "06 | VEDA BHASHYAM | BrhmaSri Krishnamurthi Sastrigal | मादन्दोऱुम् मगम्"
 unicode_script = "devanagari"
 +++
 

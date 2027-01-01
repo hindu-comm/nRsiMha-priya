@@ -1,5 +1,5 @@
 +++
-title = "08 | VEDA BHASHYAM | BrhmaSri Sundararama Vajapayee | மாதந்தோறும் மகம்"
+title = "08 | VEDA BHASHYAM | BrhmaSri Sundararama Vajapayee | मादन्दोऱुम् मगम्"
 unicode_script = "devanagari"
 +++
 

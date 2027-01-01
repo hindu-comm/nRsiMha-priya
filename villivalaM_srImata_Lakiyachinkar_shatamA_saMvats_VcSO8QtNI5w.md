@@ -1,5 +1,5 @@
 +++
-title = "வில்லிவலம் ஸ்ரீமதழகியசிங்கர் ஶதமான ஸம்வத்ஸர உபக்ரமம்-Sri U Ve Azisur Swami & Srikaryam Swami  231125"
+title = "विल्लिवलम् श्रीमदऴगियसिङ्गर् शदमाऩ संवत्सर उपक्रमम्-Sri U Ve Azisur Swami & Srikaryam Swami  231125"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "3-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம்  Dr  Mutthukrishna Bhattar & Dr.VIshnu Bhattar"
+title = "3-श्रीमदऴगियसिङ्गर् सप्तदि महोत्सवम्  Dr  Mutthukrishna Bhattar & Dr.VIshnu Bhattar"
 unicode_script = "devanagari"
 +++
 

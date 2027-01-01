@@ -1,5 +1,5 @@
 +++
-title = "பரந்யாஸமே மிக உயர்ந்த ஆத்மரக்ஷணம் | Spl Upanyasam | Valayapettai Sri UVe Ramachariar Swami | HH46 70"
+title = "परन्यासमे मिग उयर्न्द आत्मरक्षणम् | Spl Upanyasam | Valayapettai Sri UVe Ramachariar Swami | HH46 70"
 unicode_script = "devanagari"
 +++
 

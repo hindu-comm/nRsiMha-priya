@@ -1,5 +1,5 @@
 +++
-title = "வில்லிவலம் ஸ்ரீமதழகியசிங்கர் ஶதமான ஸம்வத்ஸரம் - Kaniyambakkam Sri U Ve Devanathacharya  Swami-211225"
+title = "विल्लिवलम् श्रीमदऴगियसिङ्गर् शदमाऩ संवत्सरम् - Kaniyambakkam Sri U Ve Devanathacharya  Swami-211225"
 unicode_script = "devanagari"
 +++
 

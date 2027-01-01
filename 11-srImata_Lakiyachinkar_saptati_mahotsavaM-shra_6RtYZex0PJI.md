@@ -1,5 +1,5 @@
 +++
-title = "11-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம்-ஶ்ரௌத தர்மஶாஸ்த்ர வித்வத் ஸபா-HH Upasamhara Anugraha Bhashanam"
+title = "11-श्रीमदऴगियसिङ्गर् सप्तदि महोत्सवम्-श्रौद धर्मशास्त्र वित्वत् सबा-HH Upasamhara Anugraha Bhashanam"
 unicode_script = "devanagari"
 +++
 

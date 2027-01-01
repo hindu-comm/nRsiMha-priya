@@ -1,5 +1,5 @@
 +++
-title = "05| SwarNagharmaanuvaakaartha:|VEDA BHASHYAM| Sogattur Sri UVe Ramanujacharya Swami|மாதந்தோறும் மகம்"
+title = "05| SwarNagharmaanuvaakaartha:|VEDA BHASHYAM| Sogattur Sri UVe Ramanujacharya Swami|मादन्दोऱुम् मगम्"
 unicode_script = "devanagari"
 +++
 

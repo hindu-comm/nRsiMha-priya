@@ -1,5 +1,5 @@
 +++
-title = "8-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம், ஸ்ரீமத்ஸார வித்வத் ஸதஸ் -Kadagakkudi Sri Raghavan Swami"
+title = "8-श्रीमदऴगियसिङ्गर् सप्तदि महोत्सवम्, श्रीमत्सार वित्वत् सदस् -Kadagakkudi Sri Raghavan Swami"
 unicode_script = "devanagari"
 +++
 
