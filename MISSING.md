@@ -1,6 +1,6 @@
 # Missing Transcripts — nRsiMha-priya talks नृसिंह-प्रिय-धारा
 
-Videos/episodes lacking reliable YouTube transcripts (**115** missing out of **195** total; **80** archived).
+Videos/episodes lacking reliable YouTube transcripts (**83** missing out of **195** total; **112** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/@SriNrusimhaPriya
@@ -11,24 +11,38 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 | Reason | Count |
 |---|---:|
 | Garbled / hallucinated ASR | 1 |
-| Misdetected caption language | 6 |
-| Not fetched | 106 |
+| Misdetected caption language | 20 |
+| Not fetched | 60 |
 | Transcripts disabled on YouTube | 2 |
 
 ## Garbled / hallucinated ASR (1)
 
 - [ ] `7mr-ECaINy0` | - | 40:28 | [ANANDHAMAYAN - ஆனந்தமயன்  | Special Upanyasam | Navalpakkam Sri UVe Vasudevachariar Swami | HH46 70](https://www.youtube.com/watch?v=7mr-ECaINy0) — ta: repeated token 'ஸ'
 
-## Misdetected caption language (6)
+## Misdetected caption language (20)
 
 - [ ] `4JrKfFrASlM` | - | 1:10:31 | [12|ஸ்ரீமத் வில்லிவலம் அழகியசிங்கரின் வைபவங்கள்|ஸ்ரீமத்வில்லிவலம் அழகியசிங்கர் ஶதமானமஹோத்ஸவ உபந்யாஸம்](https://www.youtube.com/watch?v=4JrKfFrASlM) — available=[ta]
 - [ ] `WwAryUZJN1w` | - | 1:34:00 | [11 | உயர்வற உயர்நலம் உடையவன் | ஸ்ரீமத் வில்லிவலம் அழகியசிங்கர் ஶதமான மஹோத்ஸவ உபந்யாஸம்](https://www.youtube.com/watch?v=WwAryUZJN1w) — available=[ta]
+- [ ] `ldAsHwhcoeg` | - | 12:20 | [25-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ ஸத்யா த்ரிவேதீ, விஷ்ணுபலி ஸம்ஸ்காரம்](https://www.youtube.com/watch?v=ldAsHwhcoeg) — available=[te]
+- [ ] `h4ujE1JRr6E` | - | 7:36 | [22-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ உ வே நரஸிம்ஹ கோபால் ஸ்வாமி, வைகானஸ கல்பஸூத்ரே விவாஹ பேதங்கள்](https://www.youtube.com/watch?v=h4ujE1JRr6E) — available=[te]
+- [ ] `UIIQ-davRAI` | - | 5:27 | [21--ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ ஜஷ்வந்த் ஸ்வாமி - பேர நிர்மாண விதி](https://www.youtube.com/watch?v=UIIQ-davRAI) — available=[te]
+- [ ] `jZtPSZ-PyaI` | - | 8:45 | [20-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ கௌதம் ஸாய் தேஜஸ்  - தருணாலய விதி](https://www.youtube.com/watch?v=jZtPSZ-PyaI) — available=[te]
+- [ ] `Z7yUcem9k-s` | - | 15:41 | [19-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- Dr ஸத்யநாராயணாசார்யுலு - உகாக்னி வைஶிஷ்ட்யம்](https://www.youtube.com/watch?v=Z7yUcem9k-s) — available=[te]
+- [ ] `HLC2mcHQllQ` | - | 7:34 | [18-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- Dr  T ப்ரஹ்மாசார்யுலு,  ஸமூர்த்தார்ச்சன ப்ரசம்ஸ உத்ஸவ வைஶிஷ்ட்யம்](https://www.youtube.com/watch?v=HLC2mcHQllQ) — available=[kn]
+- [ ] `HNvb1V8LeIw` | - | 7:55 | [17-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா-  Dr ஸ்ரீ உ வே விஷ்ணு பட்டர், தஶஹேது நிரூபணம்](https://www.youtube.com/watch?v=HNvb1V8LeIw) — available=[te]
+- [ ] `uuaLW09lXcE` | - | 18:16 | [13-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ உ வே யஷ்வந்த் தீக்ஷிதுலு, திருப்பதி,  ஸப்த கண்ட ஆராதனம்](https://www.youtube.com/watch?v=uuaLW09lXcE) — available=[kn]
+- [ ] `l_eX7hSIKRw` | - | 11:35 | [10-ஸ்ரீமதழகியசிங்கர் ஸப்ததி-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- Dr. ப்ரபாகராசார்யுலு, வைகானஸத்தின் மஹத்வம்](https://www.youtube.com/watch?v=l_eX7hSIKRw) — available=[te]
+- [ ] `8JdlV4NDC8k` | - | 14:02 | [9-ஸ்ரீமதழகியசிங்கர் ஸப்ததி-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- Ganjam Dr. ராமக்ருஷ்ணமாசார்யுலு, திருப்பதி](https://www.youtube.com/watch?v=8JdlV4NDC8k) — available=[kn]
+- [ ] `dBXOUhRq1qY` | - | 10:52 | [6-ஸ்ரீமதழகியசிங்கர் ஸப்ததி - ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா - Dr.மணிதீப் குமார், விஷ்ணுபலி வைஶிஷ்ட்யம்](https://www.youtube.com/watch?v=dBXOUhRq1qY) — available=[te]
+- [ ] `ElQNVy6zPzg` | - | 18:36 | [5-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம்-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா - Dr. பவநாராயணாசார்யுலு, திருப்பதி](https://www.youtube.com/watch?v=ElQNVy6zPzg) — available=[te]
+- [ ] `EfEEYCrbOiM` | - | 10:16 | [2-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம்-ஸ்ரீ வைகாநஸ ஆகம வித்வத் ஸபா - ஸ்ரீமத் விகனஸாசார்ய ஸ்தோத்ரபாடம்](https://www.youtube.com/watch?v=EfEEYCrbOiM) — available=[kn]
+- [ ] `8DKi-HV_V4s` | - | 42:31 | [010 | Prabuddhasya śraiṣṭyam | SRI GITA BHASHYAM | Dr. Sowrirajan Swami](https://www.youtube.com/watch?v=8DKi-HV_V4s) — available=[en]
 - [ ] `eDUk0c1gDbI` | - | 30:03 | [006 | Vēdyōpādēya Bhāvānāṁ Bhēda | SRI GITA BHASHYAM | Pucheri Thattai Sri Sudarshan Swami | MM](https://www.youtube.com/watch?v=eDUk0c1gDbI) — available=[en]
 - [ ] `lZa6Iajm-so` | - | 31:36 | [006 | Nirvikalpaka - Savikalpaka Vicāram | SRIBHASHYAM | Kaniyambakkam Sri Venkatanathan Swami | MM](https://www.youtube.com/watch?v=lZa6Iajm-so) — available=[en]
 - [ ] `iErKfvfJYKU` | - | 25:21 | [004 | Sukamahamasvāpsam Vicāram | SRIBHASHYAM | Sri Gopalakrishnan Swami | Mathanthorum Makam](https://www.youtube.com/watch?v=iErKfvfJYKU) — available=[en]
 - [ ] `iY4RUURgNbQ` | - | 28:31 | [003 | Aśrayāṉupapatti | SRIBHASHYAM | Azhisoor  Sri Srinivasacharya Swami | Mathanthorum Makam](https://www.youtube.com/watch?v=iY4RUURgNbQ) — available=[en]
 
-## Not fetched (106)
+## Not fetched (60)
 
 - [ ] `H2qnXzKWkdA` | - | - | [3-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம், ஸ்ரீமத்ஸார வித்வத் ஸதஸ்- Kaniyambakkam Sri Varadadesikan Swami](https://www.youtube.com/watch?v=H2qnXzKWkdA) — Raw caption JSON not fetched
 - [ ] `98CGmJ6PGkA` | - | - | [2-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம்-ஸ்ரீமத்ரஹஸ்யத்ரயஸாரம்-Alatturai Sri Badrinarayanacharya Swami](https://www.youtube.com/watch?v=98CGmJ6PGkA) — Raw caption JSON not fetched
@@ -90,52 +104,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `pEWQCNyt51s` | - | - | [28-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- Dr. மதுபாபு பட்டர் ஸ்வாமி - தேஹோத்பத்தி விசார:](https://www.youtube.com/watch?v=pEWQCNyt51s) — Raw caption JSON not fetched
 - [ ] `Kopsz0qvcwE` | - | - | [27-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ ராகவேந்த்ர ஸ்வாமி, தஶ ஹேது நிரூபணங்கள்](https://www.youtube.com/watch?v=Kopsz0qvcwE) — Raw caption JSON not fetched
 - [ ] `k0Xjfmd_s2Y` | - | - | [26--ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ ஸாய்குலாப் ஸ்வாமி - ஸ்னபன வைஶிஷ்ட்யம்](https://www.youtube.com/watch?v=k0Xjfmd_s2Y) — Raw caption JSON not fetched
-- [ ] `ldAsHwhcoeg` | - | - | [25-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ ஸத்யா த்ரிவேதீ, விஷ்ணுபலி ஸம்ஸ்காரம்](https://www.youtube.com/watch?v=ldAsHwhcoeg) — Raw caption JSON not fetched
-- [ ] `oTLVaNtVXqc` | - | - | [24-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஒப்பிலியப்பன் கோவில் ஸ்ரீ உ வே ஹரிநாராயண பட்டர்](https://www.youtube.com/watch?v=oTLVaNtVXqc) — Raw caption JSON not fetched
-- [ ] `jnqynbJbw7I` | - | - | [23-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ உ வே அனந்தராகவ பட்டர், கிலாதிகாரத்தில் ப்ரதிஷ்டா விதி](https://www.youtube.com/watch?v=jnqynbJbw7I) — Raw caption JSON not fetched
-- [ ] `h4ujE1JRr6E` | - | - | [22-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ உ வே நரஸிம்ஹ கோபால் ஸ்வாமி, வைகானஸ கல்பஸூத்ரே விவாஹ பேதங்கள்](https://www.youtube.com/watch?v=h4ujE1JRr6E) — Raw caption JSON not fetched
-- [ ] `UIIQ-davRAI` | - | - | [21--ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ ஜஷ்வந்த் ஸ்வாமி - பேர நிர்மாண விதி](https://www.youtube.com/watch?v=UIIQ-davRAI) — Raw caption JSON not fetched
-- [ ] `jZtPSZ-PyaI` | - | - | [20-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ கௌதம் ஸாய் தேஜஸ்  - தருணாலய விதி](https://www.youtube.com/watch?v=jZtPSZ-PyaI) — Raw caption JSON not fetched
-- [ ] `Z7yUcem9k-s` | - | - | [19-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- Dr ஸத்யநாராயணாசார்யுலு - உகாக்னி வைஶிஷ்ட்யம்](https://www.youtube.com/watch?v=Z7yUcem9k-s) — Raw caption JSON not fetched
-- [ ] `HLC2mcHQllQ` | - | - | [18-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- Dr  T ப்ரஹ்மாசார்யுலு,  ஸமூர்த்தார்ச்சன ப்ரசம்ஸ உத்ஸவ வைஶிஷ்ட்யம்](https://www.youtube.com/watch?v=HLC2mcHQllQ) — Raw caption JSON not fetched
-- [ ] `HNvb1V8LeIw` | - | - | [17-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா-  Dr ஸ்ரீ உ வே விஷ்ணு பட்டர், தஶஹேது நிரூபணம்](https://www.youtube.com/watch?v=HNvb1V8LeIw) — Raw caption JSON not fetched
-- [ ] `M42KQr6uon4` | - | - | [16-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா-ஸ்ரீ உ வே நரசிம்ஹ பட்டர், யக்ஞாதிகாரத்தில் உத்ஸவம்](https://www.youtube.com/watch?v=M42KQr6uon4) — Raw caption JSON not fetched
-- [ ] `Cvuu9-gw0Cc` | - | - | [15-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா-  புலவனூர் ஸ்ரீ உ வே கஸ்தூரிரங்க பட்டர், கும்ப பூஜா ந்யாஸ விதி](https://www.youtube.com/watch?v=Cvuu9-gw0Cc) — Raw caption JSON not fetched
-- [ ] `eOW06vE1Rlk` | - | - | [14-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா-ஸ்ரீ உ வே ஶ்ரவண்குமார் பட்டர் - ப்ராயச்சித்த விதி](https://www.youtube.com/watch?v=eOW06vE1Rlk) — Raw caption JSON not fetched
-- [ ] `uuaLW09lXcE` | - | - | [13-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ உ வே யஷ்வந்த் தீக்ஷிதுலு, திருப்பதி,  ஸப்த கண்ட ஆராதனம்](https://www.youtube.com/watch?v=uuaLW09lXcE) — Raw caption JSON not fetched
-- [ ] `6JKaOOmtg2A` | - | - | [12-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- ஸ்ரீ உ வே ஸ்ரீராம் பட்டர்,சோளஸிம்ஹபுரம்- உத்ஸவ நியமங்கள்](https://www.youtube.com/watch?v=6JKaOOmtg2A) — Raw caption JSON not fetched
-- [ ] `2ZgDdUGvSsY` | - | - | [11-ஸ்ரீமதழகியசிங்கர் ஸப்ததி-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- புரிசை ஸ்ரீ மோஹன் பட்டர்](https://www.youtube.com/watch?v=2ZgDdUGvSsY) — Raw caption JSON not fetched
-- [ ] `l_eX7hSIKRw` | - | - | [10-ஸ்ரீமதழகியசிங்கர் ஸப்ததி-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- Dr. ப்ரபாகராசார்யுலு, வைகானஸத்தின் மஹத்வம்](https://www.youtube.com/watch?v=l_eX7hSIKRw) — Raw caption JSON not fetched
-- [ ] `8JdlV4NDC8k` | - | - | [9-ஸ்ரீமதழகியசிங்கர் ஸப்ததி-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- Ganjam Dr. ராமக்ருஷ்ணமாசார்யுலு, திருப்பதி](https://www.youtube.com/watch?v=8JdlV4NDC8k) — Raw caption JSON not fetched
-- [ ] `kLz7ENL1rTk` | - | - | [03 | முமுக்ஷுத்வாதிகாரம் | வித்வான் ஸ்ரீ உ.வே. ஸௌந்தர்யபுரம் முகுந்தாச்சார் ஸ்வாமி](https://www.youtube.com/watch?v=kLz7ENL1rTk) — Raw caption JSON not fetched
-- [ ] `ovS_ajrOb6k` | - | - | [02 | லோகாயதிகபங்காதிகாரம் | வித்வான் ஸ்ரீ உ.வே. செவிலிமேடு ஸுதர்ஷனாசார்யர் ஸ்வாமி](https://www.youtube.com/watch?v=ovS_ajrOb6k) — Raw caption JSON not fetched
-- [ ] `7VP4t6IeGgk` | - | - | [8-ஸ்ரீமதழகியசிங்கர் ஸப்ததி-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா- சங்கேந்தி Dr.S முத்துக்ருஷ்ண பட்டர்](https://www.youtube.com/watch?v=7VP4t6IeGgk) — Raw caption JSON not fetched
-- [ ] `vvGHZVaCKqE` | - | - | [7-ஸ்ரீமதழகியசிங்கர் ஸப்ததி-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா-Dr. N S பார்த்தஸாரதி பட்டர்,திருவல்லிக்கேணி](https://www.youtube.com/watch?v=vvGHZVaCKqE) — Raw caption JSON not fetched
-- [ ] `hzvglfp76gk` | - | - | [01| ஸமுதாயதோஷாதிகாரம்| மஹாவித்வான் ஸ்ரீ உ.வே. நாவல்பாக்கம் யஜ்ஞவராஹ தாத்தாச்சார்யர்(கண்ணன்) ஸ்வாமி](https://www.youtube.com/watch?v=hzvglfp76gk) — Raw caption JSON not fetched
-- [ ] `dBXOUhRq1qY` | - | - | [6-ஸ்ரீமதழகியசிங்கர் ஸப்ததி - ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா - Dr.மணிதீப் குமார், விஷ்ணுபலி வைஶிஷ்ட்யம்](https://www.youtube.com/watch?v=dBXOUhRq1qY) — Raw caption JSON not fetched
-- [ ] `ElQNVy6zPzg` | - | - | [5-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம்-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா - Dr. பவநாராயணாசார்யுலு, திருப்பதி](https://www.youtube.com/watch?v=ElQNVy6zPzg) — Raw caption JSON not fetched
-- [ ] `7woN9op-0OE` | - | - | [4-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம்-ஸ்ரீ வைகானஸ ஆகம வித்வத் ஸபா - சங்கேந்தி Dr. ஸுதர்ஶன், தஞ்சாவூர்](https://www.youtube.com/watch?v=7woN9op-0OE) — Raw caption JSON not fetched
-- [ ] `68gvFL3q_bg` | - | - | [3-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம்  Dr  Mutthukrishna Bhattar & Dr.VIshnu Bhattar](https://www.youtube.com/watch?v=68gvFL3q_bg) — Raw caption JSON not fetched
-- [ ] `EfEEYCrbOiM` | - | - | [2-ஸ்ரீமதழகியசிங்கர் ஸப்ததி மஹோத்ஸவம்-ஸ்ரீ வைகாநஸ ஆகம வித்வத் ஸபா - ஸ்ரீமத் விகனஸாசார்ய ஸ்தோத்ரபாடம்](https://www.youtube.com/watch?v=EfEEYCrbOiM) — Raw caption JSON not fetched
-- [ ] `vtJ2xHPtEto` | - | - | [1-ஸ்ரீ வைகாநஸ ஆகம வித்வத் ஸபா-ஸ்ரீமதழகியசிங்கர் அனுக்ரஹம் & ஸ்ரீகார்யம் ஸ்வாமி உரை](https://www.youtube.com/watch?v=vtJ2xHPtEto) — Raw caption JSON not fetched
-- [ ] `ylRGN6q1-JM` | - | - | [08 | VEDA BHASHYAM | BrhmaSri Sundararama Vajapayee | மாதந்தோறும் மகம்](https://www.youtube.com/watch?v=ylRGN6q1-JM) — Raw caption JSON not fetched
-- [ ] `_joepsfRznM` | - | - | [07 | Nakshatra MImAmsA | VEDA BHASHYAM | Navalpakkam Sri UVe Vasudevacharyar Swami |மாதந்தோறும் மகம்](https://www.youtube.com/watch?v=_joepsfRznM) — Raw caption JSON not fetched
-- [ ] `LzeQRB6WBqc` | - | - | [06 | VEDA BHASHYAM | BrhmaSri Krishnamurthi Sastrigal | மாதந்தோறும் மகம்](https://www.youtube.com/watch?v=LzeQRB6WBqc) — Raw caption JSON not fetched
-- [ ] `1xXK9a4D3VE` | - | - | [05| SwarNagharmaanuvaakaartha:|VEDA BHASHYAM| Sogattur Sri UVe Ramanujacharya Swami|மாதந்தோறும் மகம்](https://www.youtube.com/watch?v=1xXK9a4D3VE) — Raw caption JSON not fetched
-- [ ] `Yw0x1_JMPJc` | - | - | [04 | Udgeeta Upaasanam | VEDA BHASHYAM| KeezhnathamSri UVe. Venugopalacharya Swami |மாதந்தோறும் மகம்](https://www.youtube.com/watch?v=Yw0x1_JMPJc) — Raw caption JSON not fetched
-- [ ] `xwX5sy8agZw` | - | - | [03 | DhAna Stuti: in Rg VedA | VEDA BHASHYAM| BrhmaSri Harihara Raghavendran Swami |மாதந்தோறும் மகம்](https://www.youtube.com/watch?v=xwX5sy8agZw) — Raw caption JSON not fetched
-- [ ] `v2jQ8CDl1q8` | - | - | [02 | Charanam Pavitram– Swami Desikan Vyakhyanam | VEDA BHASHYAM | Sri U.Ve. Karunakaracharya Swami](https://www.youtube.com/watch?v=v2jQ8CDl1q8) — Raw caption JSON not fetched
-- [ ] `ajo3Oyv-yU0` | - | - | [01 | Anugraha Bhashanam of Srimad Azhagiyasingar | VEDA BHASHYAM | Sri Malola Vidwat Sabha](https://www.youtube.com/watch?v=ajo3Oyv-yU0) — Raw caption JSON not fetched
-- [ ] `s3zXk6sY3vg` | - | - | [08 Vidwat Sadas Conclusion | Sri APN Swami | Sri Pazhaveri LakshmiNrusimhachariar Swami(Raghu Swami)](https://www.youtube.com/watch?v=s3zXk6sY3vg) — Raw caption JSON not fetched
-- [ ] `UCfiK5CN1Eg` | - | - | [07 ஸ்ரீமத்ரஹஸ்யத்ரயஸாரம் | பரதத்வம் ஶ்ரீ உ.வே.வித்வான் நீடாமங்கலம் லக்ஷ்மீந்ருஸிம்ஹாச்சாரியர் ஸ்வாமி](https://www.youtube.com/watch?v=UCfiK5CN1Eg) — Raw caption JSON not fetched
-- [ ] `k7wikoV8FbI` | - | - | [06 ஸ்ரீமத்ரஹஸ்யத்ரயஸாரம்|அசித்தத்வம் ஶ்ரீஉவே வித்வான் மங்களம் ஶ்ரீகாந்த் ஸ்வாமி-HH45 ஶதமான மஹோத்ஸவம்](https://www.youtube.com/watch?v=k7wikoV8FbI) — Raw caption JSON not fetched
-- [ ] `clndTSu3Q0w` | - | - | [05 பரமதபங்கம்|பரதத்வாதிகாரம் ஸ்ரீ உவே பழவேரி லக்ஷ்மீந்ருஸிம்ஹாச்சார்யார் ஸ்வாமி-HH45 ஶதமான மஹோத்ஸவம்](https://www.youtube.com/watch?v=clndTSu3Q0w) — Raw caption JSON not fetched
-- [ ] `bW09YZWSP8M` | - | - | [04 பரமதபங்கம்|அசித்தத்வாதிகாரம்  ஸ்ரீ உ.வே வில்லூர் கருணாகராச்சார்யார் ஸ்வாமி - HH45 ஶதமான மஹோத்ஸவம்](https://www.youtube.com/watch?v=bW09YZWSP8M) — Raw caption JSON not fetched
-- [ ] `GoJHHKmlVj8` | - | - | [03 ஜீவதத்வாதிகாரம் - ஸ்ரீ உ.வே தேவநாதாசார்ய ஸ்வாமி -வில்லிவலம் ஸ்ரீமத் அழகியசிங்கர் ஶதமான மஹோத்ஸவம்](https://www.youtube.com/watch?v=GoJHHKmlVj8) — Raw caption JSON not fetched
-- [ ] `HiN1nPft1us` | - | - | [02 வில்லிவலம் ஸ்ரீமத் அழகியசிங்கர் ஶதமான மஹோத்ஸவம் ப்ரஸ்தாவநாதிகாரம் - ஸ்ரீ உவே பத்மநாபாசார்ய ஸ்வாமி](https://www.youtube.com/watch?v=HiN1nPft1us) — Raw caption JSON not fetched
-- [ ] `nGVCrnTPfJs` | - | - | [01 வில்லிவலம் ஸ்ரீமத்அழகியசிங்கர் ஶதமான மஹோத்ஸவம் வித்வத்ஸதஸ் ஸ்ரீ அழிசூர் ஸ்ரீநிவாஸாசார்யார் ஸ்வாமி](https://www.youtube.com/watch?v=nGVCrnTPfJs) — Raw caption JSON not fetched
-- [ ] `8DKi-HV_V4s` | - | - | [010 | Prabuddhasya śraiṣṭyam | SRI GITA BHASHYAM | Dr. Sowrirajan Swami](https://www.youtube.com/watch?v=8DKi-HV_V4s) — Raw caption JSON not fetched
-- [ ] `rTZgDkcygCE` | - | - | [011 | கைவல்யார்த்தியும் மோக்ஷப்ராப்தியும் - விசாரம் | SRI GITA BHASHYAM |](https://www.youtube.com/watch?v=rTZgDkcygCE) — Raw caption JSON not fetched
 
 ## Transcripts disabled on YouTube (2)
 
